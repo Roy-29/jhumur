@@ -42,7 +42,7 @@ export const Navbar = () => {
         isScrolled ? 'bg-brand-ivory/90 backdrop-blur-md shadow-sm py-4' : 'bg-transparent py-6'
       }`}
     >
-      <div className="container-max mx-auto px-6 md:px-16 flex items-center justify-between">
+      <div className="w-full max-w-[1400px] mx-auto px-6 md:px-16 flex items-center justify-between">
         <a href="#home" className="font-serif text-2xl font-bold tracking-tight text-brand-charcoal">
           SJ.
         </a>

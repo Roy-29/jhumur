@@ -12,8 +12,8 @@ export const Hero = () => {
         <div className="absolute bottom-[10%] right-[5%] w-[45vw] h-[45vw] rounded-full bg-brand-charcoal/5 blur-[120px] animate-[pulse_12s_ease-in-out_infinite_2s]"></div>
       </div>
 
-      <div className="container-max mx-auto px-6 md:px-16 relative z-10">
-        <div className="flex flex-col md:flex-row items-center gap-12 lg:gap-20">
+      <div className="w-full max-w-[1400px] mx-auto px-6 md:px-16 relative z-10">
+        <div className="flex flex-col md:flex-row items-center justify-between gap-12 lg:gap-20">
           
           {/* Text Content */}
           <motion.div 

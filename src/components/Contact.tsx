@@ -4,8 +4,8 @@ import { Mail, Phone, MapPin, MessageCircle } from 'lucide-react';
 
 export const Contact = () => {
   return (
-    <section id="contact" className="py-24 md:py-32 bg-brand-ivory border-t border-brand-outline/50">
-      <div className="container-max mx-auto px-6 md:px-16 text-center">
+    <section id="contact" className="py-12 md:py-16 bg-brand-ivory border-t border-brand-outline/50">
+      <div className="w-full max-w-[1400px] mx-auto px-6 md:px-16 text-center">
         
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -18,7 +18,7 @@ export const Contact = () => {
             Whether it's technology, creativity, collaboration or a new opportunity, I'd love to connect.
           </p>
           
-          <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-4 mb-16">
+          <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-4 mb-10">
             <a 
               href={`https://mail.google.com/mail/?view=cm&fs=1&to=${profile.email}`}
               target="_blank"
@@ -60,7 +60,7 @@ export const Contact = () => {
             </a>
           </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 border-t border-brand-outline pt-12">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 border-t border-brand-outline pt-8">
             
             <a 
               href={`https://mail.google.com/mail/?view=cm&fs=1&to=${profile.email}`} 

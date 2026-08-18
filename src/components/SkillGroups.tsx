@@ -1,7 +1,27 @@
 import { motion } from 'framer-motion';
 import type { Variants } from 'framer-motion';
 import { profile } from '../data/profile';
-import { Code, Palette, MessageSquare, Award, Lightbulb } from 'lucide-react';
+import { 
+  Code, Palette, MessageSquare, Award, Lightbulb, 
+  Terminal, Database, LayoutTemplate, Server, 
+  Search, MonitorPlay, Megaphone, Users, Clock, Cpu, CheckCircle2
+} from 'lucide-react';
+
+const getSkillIcon = (skill: string) => {
+  const s = skill.toLowerCase();
+  if (s.includes('python') || s.includes('c++') || s.includes('java') || s === 'c') return <Terminal size={14} className="opacity-70" />;
+  if (s.includes('sql') || s.includes('database')) return <Database size={14} className="opacity-70" />;
+  if (s.includes('html') || s.includes('css') || s.includes('frontend') || s.includes('react')) return <LayoutTemplate size={14} className="opacity-70" />;
+  if (s.includes('node') || s.includes('backend')) return <Server size={14} className="opacity-70" />;
+  if (s.includes('machine learning') || s.includes('deep learning') || s.includes('data science')) return <Cpu size={14} className="opacity-70" />;
+  if (s.includes('seo')) return <Search size={14} className="opacity-70" />;
+  if (s.includes('video')) return <MonitorPlay size={14} className="opacity-70" />;
+  if (s.includes('social media')) return <Megaphone size={14} className="opacity-70" />;
+  if (s.includes('communication')) return <MessageSquare size={14} className="opacity-70" />;
+  if (s.includes('time')) return <Clock size={14} className="opacity-70" />;
+  if (s.includes('ambassador') || s.includes('community') || s.includes('organizing')) return <Users size={14} className="opacity-70" />;
+  return <CheckCircle2 size={14} className="opacity-70" />;
+};
 
 export const SkillGroups = () => {
   const categories = [
@@ -58,7 +78,7 @@ export const SkillGroups = () => {
   };
 
   return (
-    <section id="skills" className="py-24 md:py-32 bg-brand-ivory relative overflow-hidden">
+    <section id="skills" className="py-12 md:py-16 bg-brand-ivory relative overflow-hidden">
       
       {/* Subtle Background Glows */}
       <div className="absolute top-0 left-0 w-full h-full pointer-events-none z-0">
@@ -90,7 +110,7 @@ export const SkillGroups = () => {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-50px" }}
-          className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-3 gap-6 max-w-6xl mx-auto"
+          className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-3 gap-6 w-full max-w-[1400px] mx-auto"
         >
           {categories.map((category) => (
             <motion.div
@@ -111,8 +131,9 @@ export const SkillGroups = () => {
                   {category.items.map((skill, index) => (
                     <span
                       key={index}
-                      className="px-4 py-2 bg-brand-ivory/80 border border-brand-outline/50 rounded-full text-sm font-medium text-brand-charcoal/80 group-hover:border-brand-plum/20 hover:bg-brand-plum! hover:text-brand-ivory! transition-all duration-300 cursor-default"
+                      className="px-4 py-2 bg-brand-ivory/80 border border-brand-outline/50 rounded-full text-sm font-medium text-brand-charcoal/80 group-hover:border-brand-plum/20 hover:bg-brand-plum! hover:text-brand-ivory! transition-all duration-300 cursor-default flex items-center gap-2"
                     >
+                      {getSkillIcon(skill)}
                       {skill}
                     </span>
                   ))}

@@ -4,8 +4,8 @@ import { profile } from '../data/profile';
 
 export const EducationTimeline = () => {
   return (
-    <section id="education" className="py-24 md:py-32 bg-brand-ivory">
-      <div className="container-max mx-auto px-6 md:px-16">
+    <section id="education" className="py-12 md:py-16 bg-brand-ivory">
+      <div className="w-full max-w-[1400px] mx-auto px-6 md:px-16 relative z-10">
         
         <motion.div
           initial={{ opacity: 0, y: 20 }}

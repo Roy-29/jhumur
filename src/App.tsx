@@ -11,6 +11,7 @@ import { Footer } from './components/Footer';
 import { CustomCursor } from './components/CustomCursor';
 
 import { Marquee } from './components/Marquee';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 function App() {
   return (
@@ -28,6 +29,7 @@ function App() {
         <Contact />
       </main>
       <Footer />
+      <SpeedInsights />
     </div>
   );
 }

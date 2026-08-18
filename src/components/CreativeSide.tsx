@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion';
+import { PlayCircle, FolderHeart } from 'lucide-react';
 
 export const CreativeSide = () => {
   return (
@@ -33,27 +34,37 @@ export const CreativeSide = () => {
           </motion.div>
           
           <motion.div
-            initial={{ opacity: 0, scale: 0.95 }}
-            whileInView={{ opacity: 1, scale: 1 }}
+            initial={{ opacity: 0, x: 30 }}
+            whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-100px" }}
-            className="w-full md:w-1/2 relative"
+            className="w-full md:w-1/2 flex flex-col gap-4"
           >
-            {/* Elegant abstract representation of creativity */}
-            <div className="aspect-square md:aspect-4/3 rounded-3xl bg-brand-surface/50 backdrop-blur-xl border border-brand-outline/50 p-8 flex flex-col justify-center items-center text-center relative overflow-hidden group shadow-[0_8px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_0_40px_rgba(139,94,102,0.15)] hover:border-brand-plum/40 transition-all duration-700">
-              <div className="absolute inset-0 bg-linear-to-br from-brand-surface/40 to-transparent z-0 pointer-events-none"></div>
-              
-              <div className="relative z-10 w-24 h-24 rounded-full bg-brand-plum/10 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-700">
-                <svg className="w-10 h-10 text-brand-plum" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" /><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
-              </div>
-              
-              <h3 className="font-serif text-2xl text-brand-charcoal mb-2">Visual Storytelling</h3>
-              <p className="text-brand-charcoal/60 text-sm max-w-xs">
-                A showcase of digital content and edited videos would be presented here.
-              </p>
-              
-              {/* Decorative elements */}
-              <div className="absolute top-4 right-4 w-12 h-12 border-t border-r border-brand-plum/20 rounded-tr-xl"></div>
-              <div className="absolute bottom-4 left-4 w-12 h-12 border-b border-l border-brand-plum/20 rounded-bl-xl"></div>
+            <h3 className="font-serif text-2xl text-brand-charcoal mb-2">Featured Projects</h3>
+            <p className="text-brand-charcoal/60 text-sm mb-4">
+              Explore my video editing and content creation portfolio on Google Drive:
+            </p>
+            
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {[
+                { title: "Editing Project 1", type: "folder", url: "https://drive.google.com/drive/folders/1x3zrXMaHGEb4QY74en1eYZzcwRqex2eQ" },
+                { title: "Editing Project 2", type: "folder", url: "https://drive.google.com/drive/folders/1i5qlBD3-mlBiiuZNdQyREklGjCV13A2K" },
+                { title: "Video Showcase 1", type: "file", url: "https://drive.google.com/file/d/16j8sAAevJoYdBbIM6uU9ZxI4HlWIMeu7/view?usp=drivesdk" },
+                { title: "Video Showcase 2", type: "file", url: "https://drive.google.com/file/d/1YHoASH9Z30v_8VT-o78L-2YeAzzikdGL/view?usp=drivesdk" },
+                { title: "Editing Project 3", type: "folder", url: "https://drive.google.com/drive/folders/16N7RtFOx-nrXgxbcXXw7jStn_In7iAsi" }
+              ].map((project, i) => (
+                <a 
+                  key={i}
+                  href={project.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-4 p-4 rounded-2xl bg-brand-surface/50 backdrop-blur-md border border-brand-outline/50 hover:border-brand-plum/40 hover:bg-white/40 transition-all duration-300 shadow-[0_4px_15px_rgba(0,0,0,0.02)] hover:shadow-[0_4px_25px_rgba(139,94,102,0.1)] group"
+                >
+                  <div className="w-10 h-10 rounded-full bg-brand-plum/10 flex items-center justify-center text-brand-plum group-hover:bg-brand-plum group-hover:text-brand-ivory transition-colors">
+                    {project.type === 'folder' ? <FolderHeart size={18} /> : <PlayCircle size={18} />}
+                  </div>
+                  <span className="font-medium text-brand-charcoal text-sm group-hover:text-brand-plum transition-colors">{project.title}</span>
+                </a>
+              ))}
             </div>
           </motion.div>
           

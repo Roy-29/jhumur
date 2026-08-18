@@ -5,6 +5,7 @@ export const profile = {
   email: "sadiajhumur123@gmail.com",
   phone: "+880 1706-229973",
   linkedin: "https://www.linkedin.com/in/sadia-islam-jhumur-558652363/",
+  github: "https://github.com/Jhumur51",
   positioningStatement: "Computer Science student exploring technology, creativity and meaningful digital experiences.",
   about: "Jhumur is a dedicated and hardworking computer science student interested in leveraging technology to solve problems. With strong foundations in programming and software development, paired with creative skills in video editing and digital communication, she brings a unique, multifaceted approach to every project. Learning technology is not only about writing code — it's about creating solutions that matter.",
   education: [
@@ -28,22 +29,22 @@ export const profile = {
     }
   ],
   skills: {
-    programming: ["Python", "C", "C++", "Java"],
-    technology: ["Machine Learning", "Deep Learning", "Data Science", "HTML", "CSS", "Basic SEO"],
+    programming: ["Python", "C", "C++", "Java", "SQL"],
+    technology: ["Machine Learning", "Deep Learning", "Data Science", "HTML", "CSS", "Frontend", "Backend", "React.js", "Node.js", "Database", "Basic SEO"],
     productivity: ["MS Office", "MS PowerPoint", "MS Excel"],
     creative: ["Video Editing", "Social Media Management"],
     professional: ["Communication", "Time Management"]
   },
   leadership: [
     {
-      role: "Campus Ambassador",
+      role: "Intern",
       organization: "Fly8",
-      description: "Campus Ambassador role demonstrating student engagement, communication and community participation."
+      description: "Contributed as an intern by participating in technical tasks and organizational activities. Focused on improving communication skills, fostering teamwork, and engaging with the community to drive successful outcomes and enhance professional development."
     },
     {
       role: "Campus Ambassador",
       organization: "Smart BeeE Bangladesh",
-      description: "Campus Ambassador role demonstrating student engagement, communication and community participation."
+      description: "Represented the organization on campus by leading promotional campaigns, organizing events, and building a strong student community. Effectively communicated the brand's vision and facilitated student engagement through dynamic networking initiatives."
     }
   ]
 };

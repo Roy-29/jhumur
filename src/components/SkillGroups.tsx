@@ -10,14 +10,14 @@ export const SkillGroups = () => {
       label: 'Core Engineering', 
       icon: <Code className="text-brand-plum mb-6 group-hover:scale-110 transition-transform duration-500" size={32} strokeWidth={1.5} />,
       items: profile.skills.programming,
-      colSpan: "md:col-span-2 lg:col-span-2"
+      colSpan: "md:col-span-1 lg:col-span-1"
     },
     { 
       id: 'technology', 
       label: 'Emerging Tech', 
       icon: <Lightbulb className="text-brand-plum mb-6 group-hover:scale-110 transition-transform duration-500" size={32} strokeWidth={1.5} />,
       items: profile.skills.technology,
-      colSpan: "md:col-span-1 lg:col-span-1"
+      colSpan: "md:col-span-2 lg:col-span-2"
     },
     { 
       id: 'creative', 
@@ -38,7 +38,7 @@ export const SkillGroups = () => {
       label: 'Leadership', 
       icon: <Award className="text-brand-plum mb-6 group-hover:scale-110 transition-transform duration-500" size={32} strokeWidth={1.5} />,
       items: ['Campus Ambassador', 'Community Engagement', 'Event Organizing'],
-      colSpan: "md:col-span-2 lg:col-span-1"
+      colSpan: "md:col-span-1 lg:col-span-1"
     },
   ];
 

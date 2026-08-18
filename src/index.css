@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-ivory: var(--color-brand-ivory);
+  --color-brand-surface: var(--color-brand-surface);
+  --color-brand-charcoal: var(--color-brand-charcoal);
+  --color-brand-plum: var(--color-brand-plum);
+  --color-brand-gray: var(--color-brand-gray);
+  --color-brand-outline: var(--color-brand-outline);
+  --color-brand-footer: var(--color-brand-footer);
+  --color-brand-footer-text: var(--color-brand-footer-text);
+
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+@custom-variant dark (&:is(.dark *));
+
+@layer base {
+  :root {
+    --color-brand-ivory: #fff8f7;
+    --color-brand-surface: #ffffff;
+    --color-brand-charcoal: #1f1a1b;
+    --color-brand-plum: #8b5e66;
+    --color-brand-gray: #f2f0ed;
+    --color-brand-outline: #e5e2de;
+    --color-brand-footer: #1f1a1b;
+    --color-brand-footer-text: #fff8f7;
+    --background: var(--color-brand-ivory);
+    --foreground: var(--color-brand-charcoal);
+  }
+
+  .dark {
+    --color-brand-ivory: #161213;
+    --color-brand-surface: #1f1a1b;
+    --color-brand-charcoal: #fff8f7;
+    --color-brand-plum: #b5828b;
+    --color-brand-gray: #2a2224;
+    --color-brand-outline: #382d30;
+    --color-brand-footer: #0f0c0d;
+    --color-brand-footer-text: #f2f0ed;
+    --background: var(--color-brand-ivory);
+    --foreground: var(--color-brand-charcoal);
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-serif);
+  }
+}

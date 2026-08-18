@@ -22,14 +22,14 @@ export const profile = {
     },
     {
       degree: "SSC",
-      institution: "Muktijamann Memorial High School, Muksudpur, Gopalganj",
+      institution: "Hadiuzzaman Memorial High School, Muksudpur, Gopalganj",
       year: "2019",
       gpa: "GPA 4.94/5.00"
     }
   ],
   skills: {
     programming: ["Python", "C", "C++", "Java"],
-    technology: ["Machine Learning", "HTML", "CSS", "Basic SEO"],
+    technology: ["Machine Learning", "Deep Learning", "Data Science", "HTML", "CSS", "Basic SEO"],
     productivity: ["MS Office", "MS PowerPoint", "MS Excel"],
     creative: ["Video Editing", "Social Media Management"],
     professional: ["Communication", "Time Management"]

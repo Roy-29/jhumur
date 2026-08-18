@@ -4,7 +4,7 @@ import { Mail, MessageCircle } from 'lucide-react';
 export const Footer = () => {
   return (
     <footer className="bg-brand-footer text-brand-footer-text py-8 md:py-10">
-      <div className="w-full max-w-[1400px] mx-auto px-6 md:px-16 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div className="w-full max-w-350 mx-auto px-6 md:px-16 flex flex-col md:flex-row items-center justify-between gap-6">
         
         <div className="flex flex-col items-center md:items-start">
           <span className="font-serif text-2xl font-bold mb-2 tracking-tight">
@@ -56,7 +56,7 @@ export const Footer = () => {
         
       </div>
       
-      <div className="w-full max-w-[1400px] mx-auto px-6 md:px-16 mt-8 pt-6 border-t border-brand-footer-text/10 text-center md:text-left text-xs text-brand-footer-text/40">
+      <div className="w-full max-w-350 mx-auto px-6 md:px-16 mt-8 pt-6 border-t border-brand-footer-text/10 text-center md:text-left text-xs text-brand-footer-text/40">
         <p>&copy; {new Date().getFullYear()} Sadia Islam Jhumur &middot; Built with care by Swapnil Roy</p>
       </div>
     </footer>

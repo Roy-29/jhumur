@@ -27,7 +27,7 @@ export const About = () => {
 
   return (
     <section id="about" className="py-12 md:py-16 bg-brand-surface">
-      <div className="w-full max-w-[1400px] mx-auto px-6 md:px-16 relative z-10">
+      <div className="w-full max-w-350 mx-auto px-6 md:px-16 relative z-10">
         
         {/* Split Layout */}
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 md:gap-24 mb-24">

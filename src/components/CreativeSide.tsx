@@ -4,7 +4,7 @@ import { PlayCircle, FolderHeart } from 'lucide-react';
 export const CreativeSide = () => {
   return (
     <section className="py-12 md:py-16 bg-brand-surface">
-      <div className="w-full max-w-[1400px] mx-auto px-6 md:px-16 relative z-10">
+      <div className="w-full max-w-350 mx-auto px-6 md:px-16 relative z-10">
         
         <div className="flex flex-col md:flex-row items-center gap-12 md:gap-24">
           

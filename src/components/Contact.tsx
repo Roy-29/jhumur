@@ -5,7 +5,7 @@ import { Mail, Phone, MapPin, MessageCircle } from 'lucide-react';
 export const Contact = () => {
   return (
     <section id="contact" className="py-12 md:py-16 bg-brand-ivory border-t border-brand-outline/50">
-      <div className="w-full max-w-[1400px] mx-auto px-6 md:px-16 text-center">
+      <div className="w-full max-w-350 mx-auto px-6 md:px-16 text-center">
         
         <motion.div
           initial={{ opacity: 0, y: 20 }}

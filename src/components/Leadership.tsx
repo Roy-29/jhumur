@@ -4,7 +4,7 @@ import { profile } from '../data/profile';
 export const Leadership = () => {
   return (
     <section id="leadership" className="py-12 md:py-16 bg-brand-ivory">
-      <div className="w-full max-w-[1400px] mx-auto px-6 md:px-16 relative z-10">
+      <div className="w-full max-w-350 mx-auto px-6 md:px-16 relative z-10">
         
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 md:mb-24 gap-6">
           <motion.div

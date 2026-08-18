@@ -86,7 +86,7 @@ export const SkillGroups = () => {
         <div className="absolute bottom-[-10%] left-[-5%] w-[30vw] h-[30vw] rounded-full bg-brand-charcoal/5 blur-[100px]"></div>
       </div>
 
-      <div className="container-max mx-auto px-6 md:px-16 relative z-10">
+      <div className="w-full max-w-350 mx-auto px-6 md:px-16 relative z-10">
         
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -110,7 +110,7 @@ export const SkillGroups = () => {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-50px" }}
-          className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-3 gap-6 w-full max-w-[1400px] mx-auto"
+          className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-3 gap-6 w-full max-w-350 mx-auto"
         >
           {categories.map((category) => (
             <motion.div
